@@ -1,0 +1,25 @@
+# Environnement virtuel
+venv/
+env/
+.venv/
+ENV/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Fichiers de config locale / IDE
+.vscode/
+.idea/
+*.env
+
+# Logs et fichiers temporaires
+*.log
+.DS_Store
