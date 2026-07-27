@@ -38,4 +38,7 @@ Création d'un dépôt GitHub avec invitation d'un collaborateur, configuration 
 ## Auteur
 
 Epiphanie GODE
+le teste de conflit pour README 
+Epiphanie GODE Marie-Stella 
+ computer science
 # formation-l2-Epiphanie-GODE
