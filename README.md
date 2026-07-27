@@ -37,5 +37,6 @@ Création d'un dépôt GitHub avec invitation d'un collaborateur, configuration 
   ``` 
 ## Auteur
 
-Epiphanie GODE
+Epiphanie GODE Marie-Stella 
+ computer science
 # formation-l2-Epiphanie-GODE
