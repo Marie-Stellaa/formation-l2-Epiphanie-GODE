@@ -15,22 +15,26 @@ Création d'un dépôt GitHub avec invitation d'un collaborateur, configuration 
 
     ```bash
    git clone https://github.com/Marie-Stellaa/formation-l2-Epiphanie-GODE.git
- ``` 
+  ``` 
 
 2. Créer et activer l'environnement virtuel :
 
-   ```bash
+  ```bash
    python -m venv venv
 
    venv\Scripts\activate
- ``` 
+  ``` 
 
 3. Installer les paquets :
 
    ```bash
    pip install -r requirements.txt
- ``` 
-
+  ``` 
+4. Creation d'une branche 
+  ```bash
+   git checkout -b feature/ma-modification
+   git branch
+  ``` 
 ## Auteur
 
 Epiphanie GODE

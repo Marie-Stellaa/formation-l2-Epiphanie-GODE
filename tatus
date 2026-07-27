@@ -1,0 +1,41 @@
+[33mcommit 3f47be6caf49590fa03aea84920b7532378d7a60[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Gode Ayekpa Epiphanie Marie-Stella Rachel <ayekpa.gode@iit.ci>
+Date:   Mon Jul 27 12:38:08 2026 +0000
+
+    fix: correction et amélioration du code
+
+[33mcommit 0eba85c7dbfdb7bfcba9dad4c168a7952609bf1a[m
+Author: Gode Ayekpa Epiphanie Marie-Stella Rachel <ayekpa.gode@iit.ci>
+Date:   Mon Jul 27 12:36:49 2026 +0000
+
+    feat: ajout des fonctions utilitaires
+
+[33mcommit 1760f4d9aa912f525b2ca02b843e87be71bb6167[m
+Author: Gode Ayekpa Epiphanie Marie-Stella Rachel <ayekpa.gode@iit.ci>
+Date:   Mon Jul 27 12:35:41 2026 +0000
+
+    feat: ajout du script principal
+
+[33mcommit 86539760d2baa50342caf0ff5d419b6b4bd58fe3[m
+Author: Gode Ayekpa Epiphanie Marie-Stella Rachel <ayekpa.gode@iit.ci>
+Date:   Mon Jul 27 12:34:12 2026 +0000
+
+    chore: ajout des paquets dans le  projet
+
+[33mcommit 13829b8b887f40b19a88b21dc1213d13639a352e[m
+Author: Gode Ayekpa Epiphanie Marie-Stella Rachel <ayekpa.gode@iit.ci>
+Date:   Mon Jul 27 12:26:36 2026 +0000
+
+    docs: ajout du README
+
+[33mcommit e4a3af0d1909203265921bf4806aa64426411a27[m
+Author: Gode Ayekpa Epiphanie Marie-Stella Rachel <ayekpa.gode@iit.ci>
+Date:   Mon Jul 27 12:18:54 2026 +0000
+
+    docs: ajout du README
+
+[33mcommit 5497c6bd17fb5a265e6cbb609eddfc856982f72a[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Godé Ayekpa Epiphanie Marie-Stella Rachel <ayekpa.gode@iit.ci>
+Date:   Mon Jul 27 10:51:01 2026 +0000
+
+    Initial commit
